@@ -15,22 +15,34 @@
     <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
     <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+    <script src="js/formulario.js" defer></script>
 </head>
 
 <body>
    <header>
       <h1><a href="index.html">LaVuelta2026</a></h1>
+      <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
       <nav>
          <a href="index.html" title="Página principal del proyecto">Inicio</a>
          <a href="ciclista.html" title="Información del ciclista destacado">Ciclista</a>
          <a href="equipo.html" title="Detalles del equipo participante">Equipo</a>
          <a href="etapa.html" title="Datos de la etapa">Etapa</a>
          <a href="meteorologia.html" title="Pronóstico meteorológico de la carrera">Meteorología</a>
-         <a href="clasificaciones.html" title="Clasificaciones generales y por etapa">Clasificaciones</a>
+         <a href="clasificaciones.php" title="Clasificaciones generales y por etapa">Clasificaciones</a>
          <a href="juegos.html" title="Juego del proyecto" aria-current="page">Juegos</a>
          <a href="ayuda.html" title="Página de ayuda e información adicional">Ayuda</a>
       </nav>
    </header>
+   <!-- Herramientas -->
+   <div>
+      <search aria-label="Buscador">
+         <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+         <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..." />
+      </search>
+      <a href="php/admin.php" title="Zona privada de administración"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+   </div>
    <nav aria-label="migas">
       <ol>
          <li><a href="index.html">Inicio >></a></li>
@@ -46,15 +58,15 @@
             <legend>El Puerto de Santa María a Jerez de la Frontera </legend>
             <p>
                <label for="numeroEtapa">¿Qué número de etapa es la que aparece en el documento XML?</label>
-               <input type="number" id="numeroEtapa" min="1" max="21" />
+               <input type="number" id="numeroEtapa" name="numero-etapa" min="1" max="21" />
             </p>
             <p>
                <label for="fechaEtapa">¿En qué fecha se celebró la etapa?</label>
-               <input type="date" id="fechaEtapa" />
+               <input type="date" id="fechaEtapa" name="fecha" />
             </p>
             <p>
                <label for="salidaEtapa">¿Cuál fue el lugar de salida de la etapa?</label>
-               <select id="salidaEtapa">
+               <select id="salidaEtapa" name="salida">
                   <option value="">Seleccione una opción</option>
                   <option value="albacete">Albacete</option>
                   <option value="alcaudete">Alcaudete</option>
@@ -90,7 +102,7 @@
             </p>
             <p>
                <label for="llegadaEtapa">¿Cuál fue el lugar de llegada de la etapa?</label>
-               <select id="llegadaEtapa">
+               <select id="llegadaEtapa" name="llegada">
                   <option value="">Seleccione una opción</option>
                   <option value="albacete">Albacete</option>
                   <option value="alcoy">Alcoy</option>
@@ -162,23 +174,23 @@
             </p>
             <p>
                <label for="durezaEtapa">¿Cuánto valorarías la dureza de la etapa?</label>
-               <input type="range" id="durezaEtapa" min="1" max="10" value="5" />
+               <input type="range" id="durezaEtapa" name="dureza" min="1" max="10" value="5" />
             </p>
             <p>
                <label for="longitudEtapa">¿Cuál es la longitud de la etapa en kilómetros?</label>
-               <input type="number" id="longitudEtapa" min="0" step="0.1" />
+               <input type="number" id="longitudEtapa" name="longitud" min="0" step="0.1" />
             </p>
             <p>
                <label for="desnivelEtapa">¿Cuál es el desnivel acumulado de la etapa?</label>
-               <input type="number" id="desnivelEtapa" min="0" step="1" />
+               <input type="number" id="desnivelEtapa" name="desnivel" min="0" step="1" />
             </p>
             <p>
                <label for="descripcionEtapa">Describe brevemente la etapa:</label>
-               <textarea id="descripcionEtapa" rows="4" cols="50"></textarea>
+               <textarea id="descripcionEtapa" name="descripcion" rows="4" cols="50"></textarea>
             </p>
             <p>
                <label for="nombreParticipante">¿Cuál es tu nombre?</label>
-               <input type="text" id="nombreParticipante" />
+               <input type="text" id="nombreParticipante" name="usuario" />
             </p>
             <button type="submit">Enviar respuestas</button>
          </fieldset>

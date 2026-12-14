@@ -3,11 +3,11 @@
 <etapa tipo="contrarreloj individual">
   <nombre>El Puerto de Santa María a Jerez de la Frontera</nombre>
   <numero>18</numero>
-  <longitud_km unidad="km">32.1</longitud_km>
+  <longitud_km unidad="km">32.3</longitud_km>
   <fecha>2026-09-10</fecha>
   <tiempo_ganador>PT35M22S</tiempo_ganador>
-  <velocidad_media unidad="km/h">54.4</velocidad_media>
-  <desnivel_m unidad="m">217</desnivel_m>
+  <velocidad_media unidad="km/h">54.8</velocidad_media>
+  <desnivel_m unidad="m">190</desnivel_m>
 
   <salida>
     <lugar>
@@ -15,7 +15,7 @@
       <coordenadas>
         <coord_longitud unidad="deg">-6.23287</coord_longitud>
         <coord_latitud unidad="deg">36.59689</coord_latitud>
-        <coord_altitud unidad="m">13</coord_altitud>
+        <coord_altitud unidad="m">10</coord_altitud>
       </coordenadas>
     </lugar>
   </salida>
@@ -26,7 +26,7 @@
       <coordenadas>
         <coord_longitud unidad="deg">-6.13173</coord_longitud>
         <coord_latitud unidad="deg">36.69233</coord_latitud>
-        <coord_altitud unidad="m">45</coord_altitud>
+        <coord_altitud unidad="m">50</coord_altitud>
       </coordenadas>
     </lugar>
   </llegada>
@@ -51,187 +51,226 @@
     <sonido ruta="Podcast_Etapa18.mp3">Podcast sobre la etapa 18 de La Vuelta 2026</sonido>
   </galeria_sonidos>
 
-  <hitos />
+  <hitos>
+    <sprints>
+      <sprint tipo="intermedio">
+        <nombre_sprint>El Portal</nombre_sprint>
+        <coordenadas>
+          <coord_longitud unidad="deg">-6.133068</coord_longitud>
+          <coord_latitud unidad="deg">36.636564</coord_latitud>
+          <coord_altitud unidad="m">0</coord_altitud>
+        </coordenadas>
+        <distancia_km unidad="km">12.7</distancia_km>
+      </sprint>
+      <sprint tipo="intermedio">
+        <nombre_sprint>Lomopardo</nombre_sprint>
+        <coordenadas>
+          <coord_longitud unidad="deg">-6.082481</coord_longitud>
+          <coord_latitud unidad="deg">36.654042</coord_latitud>
+          <coord_altitud unidad="m">10</coord_altitud>
+        </coordenadas>
+        <distancia_km unidad="km">19.9</distancia_km>
+      </sprint>
+      <sprint tipo="intermedio">
+        <nombre_sprint>Estella del Marqués</nombre_sprint>
+        <coordenadas>
+          <coord_longitud unidad="deg">-6.075316</coord_longitud>
+          <coord_latitud unidad="deg">36.684860</coord_latitud>
+          <coord_altitud unidad="m">20</coord_altitud>
+        </coordenadas>
+        <distancia_km unidad="km">24.3</distancia_km>
+      </sprint>
+    </sprints>
+  </hitos>
 
   <puntos_anonimos>
     <punto nombre="Corner 1">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.233140</coord_longitud>
-        <coord_latitud unidad="deg">36.596555</coord_latitud>
-        <coord_altitud unidad="m">13</coord_altitud>
+        <coord_longitud unidad="deg">-6.233247</coord_longitud>
+        <coord_latitud unidad="deg">36.602484</coord_latitud>
+        <coord_altitud unidad="m">4</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">0</distancia_km>
+      <distancia_km unidad="km">1.0</distancia_km>
     </punto>
 
     <punto nombre="Corner 2">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.224500</coord_longitud>
-        <coord_latitud unidad="deg">36.603800</coord_latitud>
-        <coord_altitud unidad="m">24</coord_altitud>
+        <coord_longitud unidad="deg">-6.218228</coord_longitud>
+        <coord_latitud unidad="deg">36.606803</coord_latitud>
+        <coord_altitud unidad="m">4</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">1.6</distancia_km>
+      <distancia_km unidad="km">2.8</distancia_km>
     </punto>
 
     <punto nombre="Corner 3">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.214000</coord_longitud>
-        <coord_latitud unidad="deg">36.612900</coord_latitud>
-        <coord_altitud unidad="m">30</coord_altitud>
+        <coord_longitud unidad="deg">-6.209660</coord_longitud>
+        <coord_latitud unidad="deg">36.617110</coord_latitud>
+        <coord_altitud unidad="m">6</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">3.9</distancia_km>
+      <distancia_km unidad="km">4.2</distancia_km>
     </punto>
 
     <punto nombre="Corner 4">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.203000</coord_longitud>
-        <coord_latitud unidad="deg">36.621500</coord_latitud>
-        <coord_altitud unidad="m">38</coord_altitud>
+        <coord_longitud unidad="deg">-6.198694</coord_longitud>
+        <coord_latitud unidad="deg">36.629265</coord_latitud>
+        <coord_altitud unidad="m">28</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">6.1</distancia_km>
+      <distancia_km unidad="km">6.0</distancia_km>
     </punto>
 
     <punto nombre="Corner 5">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.190000</coord_longitud>
-        <coord_latitud unidad="deg">36.630000</coord_latitud>
-        <coord_altitud unidad="m">47</coord_altitud>
+        <coord_longitud unidad="deg">-6.173371</coord_longitud>
+        <coord_latitud unidad="deg">36.629594</coord_latitud>
+        <coord_altitud unidad="m">38</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">8.7</distancia_km>
+      <distancia_km unidad="km">8.3</distancia_km>
     </punto>
 
     <punto nombre="Corner 6">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.175000</coord_longitud>
-        <coord_latitud unidad="deg">36.636570</coord_latitud>
-        <coord_altitud unidad="m">56</coord_altitud>
+        <coord_longitud unidad="deg">-6.147751</coord_longitud>
+        <coord_latitud unidad="deg">36.625509</coord_latitud>
+        <coord_altitud unidad="m">20</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">10.7</distancia_km>
+      <distancia_km unidad="km">10.8</distancia_km>
     </punto>
 
     <punto nombre="Corner 7">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.133080</coord_longitud>
-        <coord_latitud unidad="deg">36.636570</coord_latitud>
-        <coord_altitud unidad="m">69</coord_altitud>
+        <coord_longitud unidad="deg">-6.137915</coord_longitud>
+        <coord_latitud unidad="deg">36.631329</coord_latitud>
+        <coord_altitud unidad="m">10</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">16.2</distancia_km>
+      <distancia_km unidad="km">11.9</distancia_km>
     </punto>
 
     <punto nombre="Corner 8">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.121000</coord_longitud>
-        <coord_latitud unidad="deg">36.643000</coord_latitud>
-        <coord_altitud unidad="m">78</coord_altitud>
+        <coord_longitud unidad="deg">-6.120079</coord_longitud>
+        <coord_latitud unidad="deg">36.622271</coord_latitud>
+        <coord_altitud unidad="m">4</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">18.5</distancia_km>
+      <distancia_km unidad="km">14.7</distancia_km>
     </punto>
 
     <punto nombre="Corner 9">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.110000</coord_longitud>
-        <coord_latitud unidad="deg">36.650000</coord_latitud>
-        <coord_altitud unidad="m">82</coord_altitud>
+        <coord_longitud unidad="deg">-6.112871</coord_longitud>
+        <coord_latitud unidad="deg">36.628798</coord_latitud>
+        <coord_altitud unidad="m">4</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">20.4</distancia_km>
+      <distancia_km unidad="km">15.6</distancia_km>
     </punto>
 
     <punto nombre="Corner 10">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.100000</coord_longitud>
-        <coord_latitud unidad="deg">36.660000</coord_latitud>
-        <coord_altitud unidad="m">90</coord_altitud>
+        <coord_longitud unidad="deg">-6.092954</coord_longitud>
+        <coord_latitud unidad="deg">36.641339</coord_latitud>
+        <coord_altitud unidad="m">6</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">22.1</distancia_km>
+      <distancia_km unidad="km">17.9</distancia_km>
     </punto>
 
     <punto nombre="Corner 11">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.090000</coord_longitud>
-        <coord_latitud unidad="deg">36.670000</coord_latitud>
-        <coord_altitud unidad="m">98</coord_altitud>
+        <coord_longitud unidad="deg">-6.086825</coord_longitud>
+        <coord_latitud unidad="deg">36.648457</coord_latitud>
+        <coord_altitud unidad="m">8</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">23.8</distancia_km>
+      <distancia_km unidad="km">18.9</distancia_km>
     </punto>
 
     <punto nombre="Corner 12">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.082000</coord_longitud>
-        <coord_latitud unidad="deg">36.678000</coord_latitud>
-        <coord_altitud unidad="m">105</coord_altitud>
+        <coord_longitud unidad="deg">-6.083185</coord_longitud>
+        <coord_latitud unidad="deg">36.648838</coord_latitud>
+        <coord_altitud unidad="m">8</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">25.4</distancia_km>
+      <distancia_km unidad="km">19.3</distancia_km>
     </punto>
 
     <punto nombre="Corner 13">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.075270</coord_longitud>
-        <coord_latitud unidad="deg">36.684950</coord_latitud>
-        <coord_altitud unidad="m">112</coord_altitud>
+        <coord_longitud unidad="deg">-6.073490</coord_longitud>
+        <coord_latitud unidad="deg">36.659217</coord_latitud>
+        <coord_altitud unidad="m">46</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">26.7</distancia_km>
+      <distancia_km unidad="km">20.9</distancia_km>
     </punto>
 
     <punto nombre="Corner 14">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.092000</coord_longitud>
-        <coord_latitud unidad="deg">36.684000</coord_latitud>
-        <coord_altitud unidad="m">109</coord_altitud>
+        <coord_longitud unidad="deg">-6.067405</coord_longitud>
+        <coord_latitud unidad="deg">36.676781</coord_latitud>
+        <coord_altitud unidad="m">50</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">25.8</distancia_km>
+      <distancia_km unidad="km">23.0</distancia_km>
     </punto>
 
     <punto nombre="Corner 15">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.105000</coord_longitud>
-        <coord_latitud unidad="deg">36.690000</coord_latitud>
-        <coord_altitud unidad="m">103</coord_altitud>
+        <coord_longitud unidad="deg">-6.083207</coord_longitud>
+        <coord_latitud unidad="deg">36.685948</coord_latitud>
+        <coord_altitud unidad="m">12</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">27.2</distancia_km>
+      <distancia_km unidad="km">25.3</distancia_km>
     </punto>
 
     <punto nombre="Corner 16">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.120000</coord_longitud>
-        <coord_latitud unidad="deg">36.693000</coord_latitud>
-        <coord_altitud unidad="m">82</coord_altitud>
+        <coord_longitud unidad="deg">-6.081703</coord_longitud>
+        <coord_latitud unidad="deg">36.690308</coord_latitud>
+        <coord_altitud unidad="m">14</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">28.9</distancia_km>
+      <distancia_km unidad="km">25.8</distancia_km>
     </punto>
 
     <punto nombre="Corner 17">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.135000</coord_longitud>
-        <coord_latitud unidad="deg">36.694000</coord_latitud>
-        <coord_altitud unidad="m">60</coord_altitud>
+        <coord_longitud unidad="deg">-6.086905</coord_longitud>
+        <coord_latitud unidad="deg">36.702107</coord_latitud>
+        <coord_altitud unidad="m">18</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">30.5</distancia_km>
+      <distancia_km unidad="km">27.4</distancia_km>
     </punto>
 
     <punto nombre="Corner 18">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.145000</coord_longitud>
-        <coord_latitud unidad="deg">36.693000</coord_latitud>
-        <coord_altitud unidad="m">54</coord_altitud>
+        <coord_longitud unidad="deg">-6.096269</coord_longitud>
+        <coord_latitud unidad="deg">36.700293</coord_latitud>
+        <coord_altitud unidad="m">26</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">31.6</distancia_km>
+      <distancia_km unidad="km">28.3</distancia_km>
     </punto>
 
     <punto nombre="Corner 19">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.140000</coord_longitud>
-        <coord_latitud unidad="deg">36.692000</coord_latitud>
-        <coord_altitud unidad="m">49</coord_altitud>
+        <coord_longitud unidad="deg">-6.106920</coord_longitud>
+        <coord_latitud unidad="deg">36.698679</coord_latitud>
+        <coord_altitud unidad="m">36</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">31.9</distancia_km>
+      <distancia_km unidad="km">29.4</distancia_km>
     </punto>
 
     <punto nombre="Corner 20">
       <coordenadas>
-        <coord_longitud unidad="deg">-6.133000</coord_longitud>
-        <coord_latitud unidad="deg">36.692000</coord_latitud>
-        <coord_altitud unidad="m">45</coord_altitud>
+        <coord_longitud unidad="deg">-6.119418</coord_longitud>
+        <coord_latitud unidad="deg">36.696348</coord_latitud>
+        <coord_altitud unidad="m">48</coord_altitud>
       </coordenadas>
-      <distancia_km unidad="km">32.1</distancia_km>
+      <distancia_km unidad="km">30.7</distancia_km>
+    </punto>
+
+    <punto nombre="Corner 21">
+      <coordenadas>
+        <coord_longitud unidad="deg">-6.125830</coord_longitud>
+        <coord_latitud unidad="deg">36.698143</coord_latitud>
+        <coord_altitud unidad="m">52</coord_altitud>
+      </coordenadas>
+      <distancia_km unidad="km">31.4</distancia_km>
     </punto>
   </puntos_anonimos>
 

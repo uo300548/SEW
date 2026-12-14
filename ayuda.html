@@ -15,22 +15,33 @@
     <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
     <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
 </head>
 
 <body>
    <header>
       <h1><a href="index.html">LaVuelta2026</a></h1>
+      <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
       <nav>
          <a href="index.html" title="Página principal del proyecto">Inicio</a>
          <a href="ciclista.html" title="Información del ciclista destacado">Ciclista</a>
          <a href="equipo.html" title="Detalles del equipo participante">Equipo</a>
          <a href="etapa.html" title="Datos de la etapa">Etapa</a>
          <a href="meteorologia.html" title="Pronóstico meteorológico de la carrera">Meteorología</a>
-         <a href="clasificaciones.html" title="Clasificaciones generales y por etapa">Clasificaciones</a>
+         <a href="clasificaciones.php" title="Clasificaciones generales y por etapa">Clasificaciones</a>
          <a href="juegos.html" title="Juego del proyecto">Juegos</a>
          <a href="ayuda.html" title="Página de ayuda e información adicional" aria-current="page">Ayuda</a>
       </nav>
    </header>
+   <!-- Herramientas -->
+   <div>
+      <search aria-label="Buscador">
+         <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+         <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..." />
+      </search>
+      <a href="php/admin.php" title="Zona privada de administración"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+   </div>
    <nav aria-label="migas">
       <ol>
          <li><a href="index.html">Inicio >></a></li>
@@ -44,40 +55,82 @@
          <p>La página de inicio presenta el proyecto LaVuelta2026 y permite acceder, 
             mediante el menú de navegación, a la información del ciclista, el equipo, 
             la etapa, la meteorología, las clasificaciones, los juegos y esta ayuda.</p>
+         <p>Además, muestra un carrusel con fotografías de La Vuelta obtenidas del servicio 
+            web de Flickr, que cambia de imagen automáticamente cada 3 segundos.</p>
+         <p>Debajo del carrusel se muestra una sección de noticias en español sobre el equipo 
+            Groupama FDJ, obtenidas del servicio web TheNewsApi, con el titular, la entradilla 
+            y un enlace a la fuente de cada noticia.</p>
+      </section>
+      <section>
+         <h3>Menú y buscador</h3>
+         <p>Todas las páginas incluyen, debajo de la cabecera, un buscador que resalta en amarillo 
+            las apariciones del texto buscado en la página actual, sin distinguir mayúsculas de minúsculas. 
+            La búsqueda se realiza pulsando la lupa o la tecla Intro, y cada nueva búsqueda elimina el 
+            resaltado de la anterior. En tabletas y móviles el menú de navegación permanece oculto y se 
+            abre o se cierra pulsando el botón de menú situado en la cabecera.</p>
       </section>
       <section>
          <h3>Ciclista</h3>
          <p>Presenta información acerca del ciclista destacado Rudy Molard. 
             Se muestran tanto datos personales como su desempeño en las distintas etapas de 2025, 
-            así como una foto suya obtenida de la página oficial de La Vuelta 2026.</p>
+            así como una foto suya obtenida de la página oficial de La Vuelta 2026. 
+            También incluye los equipos en los que ha corrido, un enlace a la ficha de su equipo, 
+            un vídeo y un audio.</p>
       </section>
       <section>
          <h3>Equipo</h3>
-         <p>Esta página está dedicada al equipo GROUPAMA-FDJ UNITED. I
-            ncluye una sección de alineación con fichas de los corredores que recogen su nombre, 
-            dorsal, fecha de nacimiento y nacionalidad.</p>
+         <p>Esta página está dedicada al equipo GROUPAMA-FDJ UNITED. Muestra su código UCI (GFC), 
+            el país al que representa (Francia), el director deportivo (BRICAUD Thierry), la categoría 
+            (UCI WorldTeam) y un enlace a su ficha oficial en La Vuelta. También incluye la alineación 
+            real de los ocho corredores del equipo, ordenados por dorsal, con su nombre, apellidos, dorsal, 
+            fecha de nacimiento y nacionalidad, obtenida mediante JavaScript a partir del fichero lavuelta.json.</p>
       </section>
       <section>
          <h3>Etapa</h3>
-         <p>La información de la etapa 18 describe una contrarreloj individual de 32,1 km entre 
+         <p>Página dedicada a la etapa 18, una contrarreloj individual de 32,3 km entre 
             El Puerto de Santa María y Jerez de la Frontera, celebrada el 10 de septiembre de 2026. 
-            Los datos incluyen salida, llegada, desnivel, recorrido geográfico y los primeros puestos 
-            de las clasificaciones de etapa y general.</p>
+            Permite seleccionar el archivo XML de la etapa (etapaEsquema.xml) desde el equipo del usuario 
+            y, tras leerlo con la API File, muestra en el título el número, la salida, la meta y la fecha de la etapa, 
+            junto con sus datos generales y referencias, las clasificaciones de la etapa, general y por equipos, 
+            las fotos, el vídeo y el audio de la etapa y el gráfico de altimetría.</p>
+         <p>Por último, se muestra un mapa dinámico (Leaflet con cartografía de OpenStreetMap) generado a partir 
+            del archivo etapa.kml, con un marcador en el punto de salida y una línea roja con el recorrido de la etapa. 
+            El mapa, al ser un servicio externo, puede generar errores y advertencias de validación HTML y de 
+            accesibilidad que no pueden corregirse desde el proyecto.</p>
       </section>
       <section>
          <h3>Meteorología</h3>
-         <p>Este apartado está destinado a consultar el pronóstico meteorológico relacionado con 
-            la carrera y sus etapas.</p>
+         <p>Este apartado muestra información de El Puerto de Santa María, ciudad de salida de la etapa 18: 
+            su gentilicio, población y las coordenadas de la Plaza de Toros. Además, muestra el tiempo 
+            meteorológico actual en el punto de salida, obtenido del servicio web de OpenWeatherMap en formato XML: 
+            icono del tiempo, temperatura, sensación térmica, humedad, presión atmosférica, velocidad y 
+            dirección del viento y horas de salida y puesta del sol.</p>
       </section>
       <section>
          <h3>Clasificaciones</h3>
-         <p>En esta sección se consultan las clasificaciones generales de la Vuelta y los resultados 
-            de cada etapa.</p>
+         <p>Página generada en el servidor con PHP a partir de la base de datos MySQL del proyecto. 
+            Muestra en el título el número de la última etapa con clasificaciones cargadas, su salida, 
+            su llegada y su fecha, y debajo tres clasificaciones: la clasificación de la etapa, la clasificación 
+            general individual (con bonificaciones y penalizaciones, sin los corredores que han abandonado) y la 
+            clasificación general por equipos (suma de los tres mejores tiempos de cada equipo en cada etapa). 
+            Si la base de datos no tiene clasificaciones cargadas, se muestra un aviso.</p>
       </section>
       <section>
          <h3>Juegos</h3>
          <p>Se presenta un cuestionario acerca de la etapa destacada en la web. 
-            Consta de 10 preguntas basadas en información que puede ser encontrada en esta página.</p>
+            Consta de 10 preguntas basadas en información que puede ser encontrada en esta web. 
+            Al pulsar el botón de envío se analizan las respuestas mediante JavaScript y se muestra, debajo 
+            del formulario, el nombre del usuario, el número de preguntas acertadas, la dureza asignada a la 
+            etapa y la descripción que ha dado de ella.</p>
+      </section>
+      <section>
+         <h3>Administración</h3>
+         <p>Todas las páginas incluyen, junto al buscador, el enlace Admin que da acceso a la zona privada 
+            de administración de la base de datos, protegida por usuario y contraseña. Una vez iniciada la sesión 
+            se puede crear, borrar y reinicializar la base de datos, cargar las etapas (archivo CSV), los equipos 
+            y corredores (archivo JSON) y los abandonos (archivo XML), y obtener de la web oficial de La Vuelta las 
+            clasificaciones de las etapas hasta la etapa indicada. El resultado de cada operación se muestra 
+            como mensaje debajo de los botones, y la sesión se puede cerrar en cualquier momento.</p>
       </section>
       <section>
          <h3>Ayuda</h3>

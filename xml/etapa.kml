@@ -6,7 +6,7 @@
       <name>Salida</name>
       <description>Plaza de Toros de El Puerto de Santa María</description>
       <Point>
-        <coordinates>-6.23287,36.59689,13.0</coordinates>
+        <coordinates>-6.23287,36.59689,10.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -20,7 +20,7 @@
       <name>Meta</name>
       <description>Jerez de la Frontera, zona de Avenida Alcalde Álvaro Domecq</description>
       <Point>
-        <coordinates>-6.13173,36.69233,45.0</coordinates>
+        <coordinates>-6.13173,36.69233,50.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -31,10 +31,52 @@
       </Style>
     </Placemark>
     <Placemark>
-      <name>Corner 1</name>
-      <description>Distancia 0 km</description>
+      <name>El Portal</name>
+      <description>Sprint intermedio - km 12.7</description>
       <Point>
-        <coordinates>-6.23314,36.596555,13.0</coordinates>
+        <coordinates>-6.133068,36.636564,0.0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ffff0000</color>
+          <scale>1.2</scale>
+          <Icon />
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>Lomopardo</name>
+      <description>Sprint intermedio - km 19.9</description>
+      <Point>
+        <coordinates>-6.082481,36.654042,10.0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ffff0000</color>
+          <scale>1.2</scale>
+          <Icon />
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>Estella del Marqués</name>
+      <description>Sprint intermedio - km 24.3</description>
+      <Point>
+        <coordinates>-6.075316,36.68486,20.0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ffff0000</color>
+          <scale>1.2</scale>
+          <Icon />
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>Corner 1</name>
+      <description>Distancia 1.0 km</description>
+      <Point>
+        <coordinates>-6.233247,36.602484,4.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -46,9 +88,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 2</name>
-      <description>Distancia 1.6 km</description>
+      <description>Distancia 2.8 km</description>
       <Point>
-        <coordinates>-6.2245,36.6038,24.0</coordinates>
+        <coordinates>-6.218228,36.606803,4.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -60,9 +102,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 3</name>
-      <description>Distancia 3.9 km</description>
+      <description>Distancia 4.2 km</description>
       <Point>
-        <coordinates>-6.214,36.6129,30.0</coordinates>
+        <coordinates>-6.20966,36.61711,6.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -74,9 +116,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 4</name>
-      <description>Distancia 6.1 km</description>
+      <description>Distancia 6.0 km</description>
       <Point>
-        <coordinates>-6.203,36.6215,38.0</coordinates>
+        <coordinates>-6.198694,36.629265,28.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -88,9 +130,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 5</name>
-      <description>Distancia 8.7 km</description>
+      <description>Distancia 8.3 km</description>
       <Point>
-        <coordinates>-6.19,36.63,47.0</coordinates>
+        <coordinates>-6.173371,36.629594,38.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -102,9 +144,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 6</name>
-      <description>Distancia 10.7 km</description>
+      <description>Distancia 10.8 km</description>
       <Point>
-        <coordinates>-6.175,36.63657,56.0</coordinates>
+        <coordinates>-6.147751,36.625509,20.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -116,9 +158,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 7</name>
-      <description>Distancia 16.2 km</description>
+      <description>Distancia 11.9 km</description>
       <Point>
-        <coordinates>-6.13308,36.63657,69.0</coordinates>
+        <coordinates>-6.137915,36.631329,10.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -130,9 +172,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 8</name>
-      <description>Distancia 18.5 km</description>
+      <description>Distancia 14.7 km</description>
       <Point>
-        <coordinates>-6.121,36.643,78.0</coordinates>
+        <coordinates>-6.120079,36.622271,4.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -144,9 +186,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 9</name>
-      <description>Distancia 20.4 km</description>
+      <description>Distancia 15.6 km</description>
       <Point>
-        <coordinates>-6.11,36.65,82.0</coordinates>
+        <coordinates>-6.112871,36.628798,4.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -158,9 +200,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 10</name>
-      <description>Distancia 22.1 km</description>
+      <description>Distancia 17.9 km</description>
       <Point>
-        <coordinates>-6.1,36.66,90.0</coordinates>
+        <coordinates>-6.092954,36.641339,6.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -172,9 +214,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 11</name>
-      <description>Distancia 23.8 km</description>
+      <description>Distancia 18.9 km</description>
       <Point>
-        <coordinates>-6.09,36.67,98.0</coordinates>
+        <coordinates>-6.086825,36.648457,8.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -186,9 +228,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 12</name>
-      <description>Distancia 25.4 km</description>
+      <description>Distancia 19.3 km</description>
       <Point>
-        <coordinates>-6.082,36.678,105.0</coordinates>
+        <coordinates>-6.083185,36.648838,8.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -200,9 +242,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 13</name>
-      <description>Distancia 26.7 km</description>
+      <description>Distancia 20.9 km</description>
       <Point>
-        <coordinates>-6.07527,36.68495,112.0</coordinates>
+        <coordinates>-6.07349,36.659217,46.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -214,9 +256,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 14</name>
-      <description>Distancia 25.8 km</description>
+      <description>Distancia 23.0 km</description>
       <Point>
-        <coordinates>-6.092,36.684,109.0</coordinates>
+        <coordinates>-6.067405,36.676781,50.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -228,9 +270,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 15</name>
-      <description>Distancia 27.2 km</description>
+      <description>Distancia 25.3 km</description>
       <Point>
-        <coordinates>-6.105,36.69,103.0</coordinates>
+        <coordinates>-6.083207,36.685948,12.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -242,9 +284,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 16</name>
-      <description>Distancia 28.9 km</description>
+      <description>Distancia 25.8 km</description>
       <Point>
-        <coordinates>-6.12,36.693,82.0</coordinates>
+        <coordinates>-6.081703,36.690308,14.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -256,9 +298,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 17</name>
-      <description>Distancia 30.5 km</description>
+      <description>Distancia 27.4 km</description>
       <Point>
-        <coordinates>-6.135,36.694,60.0</coordinates>
+        <coordinates>-6.086905,36.702107,18.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -270,9 +312,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 18</name>
-      <description>Distancia 31.6 km</description>
+      <description>Distancia 28.3 km</description>
       <Point>
-        <coordinates>-6.145,36.693,54.0</coordinates>
+        <coordinates>-6.096269,36.700293,26.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -284,9 +326,9 @@
     </Placemark>
     <Placemark>
       <name>Corner 19</name>
-      <description>Distancia 31.9 km</description>
+      <description>Distancia 29.4 km</description>
       <Point>
-        <coordinates>-6.14,36.692,49.0</coordinates>
+        <coordinates>-6.10692,36.698679,36.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -298,9 +340,23 @@
     </Placemark>
     <Placemark>
       <name>Corner 20</name>
-      <description>Distancia 32.1 km</description>
+      <description>Distancia 30.7 km</description>
       <Point>
-        <coordinates>-6.133,36.692,45.0</coordinates>
+        <coordinates>-6.119418,36.696348,48.0</coordinates>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <scale>1.2</scale>
+          <Icon />
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>Corner 21</name>
+      <description>Distancia 31.4 km</description>
+      <Point>
+        <coordinates>-6.12583,36.698143,52.0</coordinates>
       </Point>
       <Style>
         <IconStyle>
@@ -315,28 +371,32 @@
       <LineString>
         <extrude>1</extrude>
         <tessellate>1</tessellate>
-        <coordinates>-6.23287,36.59689,13.0
--6.23314,36.596555,13.0
--6.2245,36.6038,24.0
--6.214,36.6129,30.0
--6.203,36.6215,38.0
--6.19,36.63,47.0
--6.175,36.63657,56.0
--6.13308,36.63657,69.0
--6.121,36.643,78.0
--6.11,36.65,82.0
--6.1,36.66,90.0
--6.09,36.67,98.0
--6.082,36.678,105.0
--6.07527,36.68495,112.0
--6.092,36.684,109.0
--6.105,36.69,103.0
--6.12,36.693,82.0
--6.135,36.694,60.0
--6.145,36.693,54.0
--6.14,36.692,49.0
--6.133,36.692,45.0
--6.13173,36.69233,45.0</coordinates>
+        <coordinates>-6.23287,36.59689,10.0
+-6.233247,36.602484,4.0
+-6.218228,36.606803,4.0
+-6.20966,36.61711,6.0
+-6.198694,36.629265,28.0
+-6.173371,36.629594,38.0
+-6.147751,36.625509,20.0
+-6.137915,36.631329,10.0
+-6.133068,36.636564,0.0
+-6.120079,36.622271,4.0
+-6.112871,36.628798,4.0
+-6.092954,36.641339,6.0
+-6.086825,36.648457,8.0
+-6.083185,36.648838,8.0
+-6.082481,36.654042,10.0
+-6.07349,36.659217,46.0
+-6.067405,36.676781,50.0
+-6.075316,36.68486,20.0
+-6.083207,36.685948,12.0
+-6.081703,36.690308,14.0
+-6.086905,36.702107,18.0
+-6.096269,36.700293,26.0
+-6.10692,36.698679,36.0
+-6.119418,36.696348,48.0
+-6.12583,36.698143,52.0
+-6.13173,36.69233,50.0</coordinates>
       </LineString>
       <Style>
         <LineStyle>

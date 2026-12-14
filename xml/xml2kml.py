@@ -113,7 +113,8 @@ class XmlToKml:
             nombre = self.obtener_texto(puerto, './ns:nombre_puerto')
             categoria = puerto.get('categoria', 'sin categoria')
             coords = self.obtener_coordenada(puerto)
-            puertos.append({'nombre': nombre, 'categoria': categoria, 'coordenadas': coords})
+            distancia = self.obtener_texto(puerto, './ns:distancia_km')
+            puertos.append({'nombre': nombre, 'categoria': categoria, 'coordenadas': coords, 'distancia': distancia})
         return puertos
 
     def extraer_sprints(self):
@@ -126,8 +127,29 @@ class XmlToKml:
             nombre = self.obtener_texto(sprint, './ns:nombre_sprint')
             tipo = sprint.get('tipo', 'sin tipo')
             coords = self.obtener_coordenada(sprint)
-            sprints.append({'nombre': nombre, 'tipo': tipo, 'coordenadas': coords})
+            distancia = self.obtener_texto(sprint, './ns:distancia_km')
+            sprints.append({'nombre': nombre, 'tipo': tipo, 'coordenadas': coords, 'distancia': distancia})
         return sprints
+
+    def add_placemark_point(self, nombre, descripcion, longitud, latitud, altitud, color):
+        """Añade al documento KML un Placemark de tipo punto con el color indicado."""
+        placemark = ET.SubElement(self.document, 'Placemark')
+        ET.SubElement(placemark, 'name').text = nombre
+        ET.SubElement(placemark, 'description').text = descripcion
+        point = ET.SubElement(placemark, 'Point')
+        ET.SubElement(point, 'coordinates').text = f'{longitud},{latitud},{altitud}'
+        style = ET.SubElement(placemark, 'Style')
+        icon_style = ET.SubElement(style, 'IconStyle')
+        ET.SubElement(icon_style, 'color').text = color
+        ET.SubElement(icon_style, 'scale').text = '1.2'
+        ET.SubElement(icon_style, 'Icon')
+
+    def distancia_float(self, elemento):
+        """Clave de ordenación: distancia desde la salida como número."""
+        try:
+            return float(elemento['distancia'])
+        except (TypeError, ValueError):
+            return 0.0
 
     def crear_kml(self):
         """Crea el árbol KML con puntos y recorridos."""
@@ -144,46 +166,36 @@ class XmlToKml:
         puertos = self.extraer_puertos()
         sprints = self.extraer_sprints()
 
-        def add_placemark_point(nombre, descripcion, longitud, latitud, altitud, color):
-            placemark = ET.SubElement(self.document, 'Placemark')
-            ET.SubElement(placemark, 'name').text = nombre
-            ET.SubElement(placemark, 'description').text = descripcion
-            point = ET.SubElement(placemark, 'Point')
-            ET.SubElement(point, 'coordinates').text = f'{longitud},{latitud},{altitud}'
-            style = ET.SubElement(placemark, 'Style')
-            icon_style = ET.SubElement(style, 'IconStyle')
-            ET.SubElement(icon_style, 'color').text = color
-            ET.SubElement(icon_style, 'scale').text = '1.2'
-            ET.SubElement(icon_style, 'Icon')
-
         if salida['coordenadas'] is not None:
             lon, lat, alt = salida['coordenadas']
-            add_placemark_point('Salida', salida['nombre'], lon, lat, alt, 'ff0000ff')
+            self.add_placemark_point('Salida', salida['nombre'], lon, lat, alt, 'ff0000ff')
 
         if llegada['coordenadas'] is not None:
             lon, lat, alt = llegada['coordenadas']
-            add_placemark_point('Meta', llegada['nombre'], lon, lat, alt, 'ff0000ff')
+            self.add_placemark_point('Meta', llegada['nombre'], lon, lat, alt, 'ff0000ff')
 
         for puerto in puertos:
             if puerto['coordenadas'] is not None:
                 lon, lat, alt = puerto['coordenadas']
-                add_placemark_point(f'Puerto: {puerto["nombre"]}', f'Categoría {puerto["categoria"]}', lon, lat, alt, 'ff00ff00')
+                self.add_placemark_point(f'Puerto: {puerto["nombre"]}', f'Categoría {puerto["categoria"]} - km {puerto["distancia"]}', lon, lat, alt, 'ff00ff00')
 
         for sprint in sprints:
             if sprint['coordenadas'] is not None:
                 lon, lat, alt = sprint['coordenadas']
-                add_placemark_point(f'Sprint: {sprint["nombre"]}', sprint['tipo'], lon, lat, alt, 'ffff0000')
+                self.add_placemark_point(sprint['nombre'], f'Sprint {sprint["tipo"]} - km {sprint["distancia"]}', lon, lat, alt, 'ffff0000')
 
         for punto in puntos_anonimos:
             if punto['coordenadas'] is not None:
                 lon, lat, alt = punto['coordenadas']
-                add_placemark_point(f'{punto["nombre"]}', f'Distancia {punto["distancia"]} km', lon, lat, alt, 'ff00ffff')
+                self.add_placemark_point(f'{punto["nombre"]}', f'Distancia {punto["distancia"]} km', lon, lat, alt, 'ff00ffff')
 
+        # El recorrido une puntos anónimos e hitos ordenados por su distancia desde la salida
+        tramos = [p for p in puntos_anonimos + puertos + sprints if p['coordenadas'] is not None]
+        tramos.sort(key=self.distancia_float)
         route = []
-        for punto in puntos_anonimos:
-            if punto['coordenadas'] is not None:
-                lon, lat, alt = punto['coordenadas']
-                route.append(f'{lon},{lat},{alt}')
+        for punto in tramos:
+            lon, lat, alt = punto['coordenadas']
+            route.append(f'{lon},{lat},{alt}')
 
         if salida['coordenadas'] is not None:
             lon, lat, alt = salida['coordenadas']

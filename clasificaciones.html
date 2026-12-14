@@ -15,11 +15,14 @@
     <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
     <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
 </head>
 
 <body>
    <header>
       <h1><a href="index.html">LaVuelta2026</a></h1>
+      <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
       <nav>
          <a href="index.html" title="Página principal del proyecto">Inicio</a>
          <a href="ciclista.html" title="Información del ciclista destacado">Ciclista</a>
@@ -31,6 +34,10 @@
          <a href="ayuda.html" title="Página de ayuda e información adicional">Ayuda</a>
       </nav>
    </header>
+   <search aria-label="Buscador">
+      <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" /></label>
+      <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..." />
+   </search>
    <nav aria-label="migas">
       <ol>
          <li><a href="index.html">Inicio >></a></li>

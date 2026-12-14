@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="384" viewBox="0 0 1000 600">
+<rect x="0" y="0" width="1000" height="600" fill="white"/>
+<line x1="50" y1="550" x2="950" y2="550" stroke="black" stroke-width="1"/>
+<line x1="50" y1="250" x2="50" y2="550" stroke="black" stroke-width="1"/>
+<line x1="50" y1="550.00" x2="950" y2="550.00" stroke="#dddddd" stroke-width="0.8"/>
+<text x="10" y="548.00" font-size="12" fill="black">0 m</text>
+<line x1="50" y1="490.00" x2="950" y2="490.00" stroke="#dddddd" stroke-width="0.8"/>
+<text x="10" y="488.00" font-size="12" fill="black">10 m</text>
+<line x1="50" y1="430.00" x2="950" y2="430.00" stroke="#dddddd" stroke-width="0.8"/>
+<text x="10" y="428.00" font-size="12" fill="black">21 m</text>
+<line x1="50" y1="370.00" x2="950" y2="370.00" stroke="#dddddd" stroke-width="0.8"/>
+<text x="10" y="368.00" font-size="12" fill="black">31 m</text>
+<line x1="50" y1="310.00" x2="950" y2="310.00" stroke="#dddddd" stroke-width="0.8"/>
+<text x="10" y="308.00" font-size="12" fill="black">42 m</text>
+<line x1="50" y1="250.00" x2="950" y2="250.00" stroke="#dddddd" stroke-width="0.8"/>
+<text x="10" y="248.00" font-size="12" fill="black">52 m</text>
+<line x1="50.00" y1="550" x2="50.00" y2="556" stroke="black" stroke-width="1"/>
+<text x="40.00" y="570.00" font-size="12" fill="black">0.0 km</text>
+<line x1="140.00" y1="550" x2="140.00" y2="556" stroke="black" stroke-width="1"/>
+<text x="130.00" y="570.00" font-size="12" fill="black">3.2 km</text>
+<line x1="230.00" y1="550" x2="230.00" y2="556" stroke="black" stroke-width="1"/>
+<text x="220.00" y="570.00" font-size="12" fill="black">6.5 km</text>
+<line x1="320.00" y1="550" x2="320.00" y2="556" stroke="black" stroke-width="1"/>
+<text x="310.00" y="570.00" font-size="12" fill="black">9.7 km</text>
+<line x1="410.00" y1="550" x2="410.00" y2="556" stroke="black" stroke-width="1"/>
+<text x="400.00" y="570.00" font-size="12" fill="black">12.9 km</text>
+<line x1="500.00" y1="550" x2="500.00" y2="556" stroke="black" stroke-width="1"/>
+<text x="490.00" y="570.00" font-size="12" fill="black">16.1 km</text>
+<line x1="590.00" y1="550" x2="590.00" y2="556" stroke="black" stroke-width="1"/>
+<text x="580.00" y="570.00" font-size="12" fill="black">19.4 km</text>
+<line x1="680.00" y1="550" x2="680.00" y2="556" stroke="black" stroke-width="1"/>
+<text x="670.00" y="570.00" font-size="12" fill="black">22.6 km</text>
+<line x1="770.00" y1="550" x2="770.00" y2="556" stroke="black" stroke-width="1"/>
+<text x="760.00" y="570.00" font-size="12" fill="black">25.8 km</text>
+<line x1="860.00" y1="550" x2="860.00" y2="556" stroke="black" stroke-width="1"/>
+<text x="850.00" y="570.00" font-size="12" fill="black">29.1 km</text>
+<line x1="950.00" y1="550" x2="950.00" y2="556" stroke="black" stroke-width="1"/>
+<text x="940.00" y="570.00" font-size="12" fill="black">32.3 km</text>
+<polygon points="50.00,550.00 50.00,492.31 77.86,526.92 128.02,526.92 167.03,515.38 217.18,388.46 281.27,330.77 350.93,434.62 381.58,492.31 403.87,550.00 459.60,526.92 484.67,526.92 548.76,515.38 576.63,503.85 587.77,503.85 604.49,492.31 632.35,284.62 690.87,261.54 727.09,434.62 754.95,480.77 768.89,469.23 813.47,446.15 838.54,400.00 869.20,342.31 905.42,273.08 924.92,250.00 950.00,261.54 950.00,550.00" fill="#cfe9ff" stroke="none"/>
+<polyline points="50.00,492.31 77.86,526.92 128.02,526.92 167.03,515.38 217.18,388.46 281.27,330.77 350.93,434.62 381.58,492.31 403.87,550.00 459.60,526.92 484.67,526.92 548.76,515.38 576.63,503.85 587.77,503.85 604.49,492.31 632.35,284.62 690.87,261.54 727.09,434.62 754.95,480.77 768.89,469.23 813.47,446.15 838.54,400.00 869.20,342.31 905.42,273.08 924.92,250.00 950.00,261.54" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<line x1="50.00" y1="550" x2="50.00" y2="246" stroke="#555555" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="50.00" cy="492.31" r="4" fill="#ff5722"/>
+<text x="54.00" y="242" font-size="12" font-weight="bold" fill="black" transform="rotate(-90 54.00 242)">El Puerto de Santa María / 10 m</text>
+<text x="40.00" y="584.00" font-size="11" font-weight="bold" fill="#c62828">0.0 km</text>
+<circle cx="77.86" cy="526.92" r="2" fill="#1f77b4"/>
+<circle cx="128.02" cy="526.92" r="2" fill="#1f77b4"/>
+<circle cx="167.03" cy="515.38" r="2" fill="#1f77b4"/>
+<circle cx="217.18" cy="388.46" r="2" fill="#1f77b4"/>
+<circle cx="281.27" cy="330.77" r="2" fill="#1f77b4"/>
+<circle cx="350.93" cy="434.62" r="2" fill="#1f77b4"/>
+<circle cx="381.58" cy="492.31" r="2" fill="#1f77b4"/>
+<line x1="403.87" y1="550" x2="403.87" y2="246" stroke="#555555" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="403.87" cy="550.00" r="4" fill="#ff5722"/>
+<text x="407.87" y="242" font-size="12" font-weight="bold" fill="black" transform="rotate(-90 407.87 242)">El Portal / 0 m</text>
+<text x="393.87" y="584.00" font-size="11" font-weight="bold" fill="#c62828">12.7 km</text>
+<circle cx="459.60" cy="526.92" r="2" fill="#1f77b4"/>
+<circle cx="484.67" cy="526.92" r="2" fill="#1f77b4"/>
+<circle cx="548.76" cy="515.38" r="2" fill="#1f77b4"/>
+<circle cx="576.63" cy="503.85" r="2" fill="#1f77b4"/>
+<circle cx="587.77" cy="503.85" r="2" fill="#1f77b4"/>
+<line x1="604.49" y1="550" x2="604.49" y2="246" stroke="#555555" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="604.49" cy="492.31" r="4" fill="#ff5722"/>
+<text x="608.49" y="242" font-size="12" font-weight="bold" fill="black" transform="rotate(-90 608.49 242)">Lomopardo / 10 m</text>
+<text x="594.49" y="584.00" font-size="11" font-weight="bold" fill="#c62828">19.9 km</text>
+<circle cx="632.35" cy="284.62" r="2" fill="#1f77b4"/>
+<circle cx="690.87" cy="261.54" r="2" fill="#1f77b4"/>
+<line x1="727.09" y1="550" x2="727.09" y2="246" stroke="#555555" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="727.09" cy="434.62" r="4" fill="#ff5722"/>
+<text x="731.09" y="242" font-size="12" font-weight="bold" fill="black" transform="rotate(-90 731.09 242)">Estella del Marqués / 20 m</text>
+<text x="717.09" y="584.00" font-size="11" font-weight="bold" fill="#c62828">24.3 km</text>
+<circle cx="754.95" cy="480.77" r="2" fill="#1f77b4"/>
+<circle cx="768.89" cy="469.23" r="2" fill="#1f77b4"/>
+<circle cx="813.47" cy="446.15" r="2" fill="#1f77b4"/>
+<circle cx="838.54" cy="400.00" r="2" fill="#1f77b4"/>
+<circle cx="869.20" cy="342.31" r="2" fill="#1f77b4"/>
+<circle cx="905.42" cy="273.08" r="2" fill="#1f77b4"/>
+<circle cx="924.92" cy="250.00" r="2" fill="#1f77b4"/>
+<line x1="950.00" y1="550" x2="950.00" y2="246" stroke="#555555" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="950.00" cy="261.54" r="4" fill="#ff5722"/>
+<text x="954.00" y="242" font-size="12" font-weight="bold" fill="black" transform="rotate(-90 954.00 242)">Jerez de la Frontera / 50 m</text>
+<text x="940.00" y="584.00" font-size="11" font-weight="bold" fill="#c62828">32.3 km</text>
+<text x="350.0" y="25.0" font-size="16" fill="black">Altimetría de la etapa</text>
+</svg>
